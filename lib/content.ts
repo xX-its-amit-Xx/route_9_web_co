@@ -99,52 +99,48 @@ export const PILLARS = [
 // ─── Pricing ─────────────────────────────────────────────────────────────────
 export const PRICING = [
   {
-    name: "Starter",
-    setup: "$750",
-    monthly: "$40/mo",
-    description: "Everything a local shop needs to look good online and get found.",
+    name: "Be Found",
+    setup: "$600",
+    monthly: "$20/mo",
+    description: "A fast, mobile-first site that people and AI assistants can both read.",
     features: [
-      "5-page custom website",
-      "Home, About, Menu/Services, Contact, Gallery",
-      "Mobile-responsive and fast",
-      "Custom domain setup",
-      "Google Maps embed",
-      "Up to 2 content updates/month",
-      "Hosting, security patches & uptime monitoring",
+      "1-5 page site: hours, prices, address, map",
+      "One clear booking link or form",
+      "Structured data (schema.org JSON-LD) so assistants can read your facts",
+      "Domain, hosting and security",
+      "1 small edit per month",
     ],
-    ideal: "Barbershops, small salons, single-location restaurants",
+    ideal: "Shops with no site, or one that is out of date",
     highlighted: false,
     cta: "Get started",
   },
   {
-    name: "Pro",
-    setup: "$1,500",
-    monthly: "$75/mo",
-    description: "For established businesses ready to do more with their online presence.",
+    name: "Keep Fresh",
+    setup: "$1,200",
+    monthly: "$65/mo",
+    description: "Everything in Be Found, plus your listings and a simple way to keep them current.",
     features: [
-      "Everything in Starter",
-      "Booking integration (Calendly, Vagaro, Booksy, etc.)",
-      "Custom domain email",
-      "QR code menu — update without reprinting",
-      "Social media feeds embedded",
-      "Up to 4 content updates/month",
+      "Everything in Be Found",
+      "Google Business Profile, Apple and Bing listings completed",
+      "Text or form a change (\"Saturday hours 9-4\") and we update it after your approval",
+      "Weekly check, up to 4 edits per month",
     ],
-    ideal: "Established restaurants, cafes, bakeries",
+    ideal: "Barbershops, salons, tailors, cafes and other independent shops",
     highlighted: true,
     cta: "Get started",
   },
   {
-    name: "Custom",
-    setup: "Let's talk",
-    monthly: "",
-    description: "For shops with specific needs we should figure out together first.",
+    name: "Book Through Assistants",
+    setup: "$2,400",
+    monthly: "$120/mo",
+    description: "Everything in Keep Fresh, plus online booking that assistants and browsers can complete.",
     features: [
-      "E-commerce & online ordering",
-      "Square POS integration",
-      "Multi-location support",
-      "Anything else — just ask",
+      "Everything in Keep Fresh",
+      "Booking wired to Booksy, Fresha or Square (you pay the platform)",
+      "llms.txt and a booking page an AI agent can finish",
+      "Monthly assistant test report: same prompt on several assistants, dated results",
     ],
-    ideal: "Shops with specific or complex requirements",
+    ideal: "Appointment businesses that want bookings from search and assistants",
     highlighted: false,
     cta: "Get in touch",
   },
@@ -152,7 +148,7 @@ export const PRICING = [
 
 export const FOUNDING_OFFER = {
   headline: "Founding pricing — first three Shrewsbury shops only",
-  body: "$300 one-time + $30/month for life on the Starter tier. Mention this when we talk.",
+  body: "Keep Fresh at the Be Found setup price: $600 one-time + $65/month, in exchange for a testimonial and permission to show before and after. Mention this when we talk.",
 } as const;
 
 // ─── Maintenance FAQ ──────────────────────────────────────────────────────────
@@ -171,7 +167,7 @@ export const FAQ = [
   },
   {
     q: "Can my menu be a QR code?",
-    a: "Yes — included in the Pro tier. One URL, update the menu anytime. No reprinting laminated menus every time the prices change.",
+    a: "Yes — a QR code pointing at your page comes with any tier. One URL, update the menu anytime. No reprinting laminated menus every time the prices change.",
   },
   {
     q: "Who actually owns my website?",
@@ -353,7 +349,7 @@ export const DESIGN_LENS = {
       target: "pricing",
       title: "Anchoring, admitted",
       body:
-        "Three tiers, middle one glowing. You looked at Pro first — everyone does. Restaurants do this on menus too. Second layer: telling you this and still charging it is a transparency play, and transparency converts.",
+        "Three tiers, middle one glowing. You looked at Keep Fresh first — everyone does. Restaurants do this on menus too. Second layer: telling you this and still charging it is a transparency play, and transparency converts.",
       meta: 2,
     },
     {

@@ -8,7 +8,7 @@ type Message = { role: "user" | "assistant"; content: string };
 const QUICK_QUESTIONS = [
   "How much does a website cost?",
   "How fast can you launch?",
-  "What's included in Starter?",
+  "What's included in Keep Fresh?",
   "Can we meet at my shop?",
 ];
 

@@ -164,7 +164,7 @@ export function Pricing() {
                     >
                       {tier.setup}
                     </span>
-                    {tier.setup !== "Let's talk" && (
+                    {tier.setup.startsWith("$") && (
                       <span className={`text-[10px] font-semibold uppercase tracking-[0.14em] ${tier.highlighted ? "text-[#9B8C7D]" : "text-muted"}`}>
                         one-time
                       </span>

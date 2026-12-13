@@ -15,8 +15,8 @@
  *     shadow where the slate sits recessed behind the frame
  *   - Hand-lettered chalk text with a soft dust-glow halo behind the
  *     price so the chalk reads freshly drawn
- *   - Original $750 price with a hand-drawn slash through it; the
- *     replacement $300 below it in larger, decorated type
+ *   - Original $1,200 price with a hand-drawn slash through it; the
+ *     replacement $600 below it in larger, decorated type
  *   - "Today's Special" header in italic, ornamental fleurons, and a
  *     "1 spot left" footer line in handwritten chalk
  *
@@ -27,7 +27,7 @@ export function ChalkboardSpecial() {
   return (
     <div
       role="img"
-      aria-label="Today's special: $750 founding offer, now $300 — only 1 Route 9 shop spot left."
+      aria-label="Today's special: $1,200 Keep Fresh setup, founding price $600 — only 1 Route 9 shop spot left."
       className="chalkboard-special inline-block select-none"
       style={{
         width: 280,
@@ -236,7 +236,7 @@ export function ChalkboardSpecial() {
             fill="rgba(243,233,213,0.55)"
             letterSpacing="0.02em"
           >
-            $750
+            $1,200
           </text>
           {/* Hand-drawn slash through it */}
           <path
@@ -265,7 +265,7 @@ export function ChalkboardSpecial() {
             strokeWidth="5"
             letterSpacing="-0.02em"
           >
-            $300
+            $600
           </text>
           <text
             x="140" y="208"
@@ -280,7 +280,7 @@ export function ChalkboardSpecial() {
             stroke="#D4682A"
             strokeWidth="1"
           >
-            $300
+            $600
           </text>
           {/* Two-tier underline with squiggle */}
           <path

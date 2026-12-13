@@ -70,7 +70,7 @@ export function jsonLd() {
         // Locality only: no street address is published (PLACEHOLDER if a storefront is ever added).
         address: { "@type": "PostalAddress", addressLocality: "Shrewsbury", addressRegion: "MA", addressCountry: "US" },
         areaServed: SITE.location ? ["Shrewsbury", "Westborough", "Northborough", "Worcester", "Framingham"].map((n) => ({ "@type": "City", name: `${n}, MA` })) : undefined,
-        priceRange: "$40-$75 per month plus $750-$1,500 setup",
+        priceRange: "$20-$120 per month plus $600-$2,400 setup",
         knowsAbout: ["Web design", "Local SEO", "Google Business Profile", "Online booking"],
         sameAs: [SITE.personalSite].filter(Boolean),
         potentialAction: {

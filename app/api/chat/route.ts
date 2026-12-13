@@ -16,32 +16,23 @@ Services:
 - Ongoing hosting, security, and content updates
 
 Pricing:
-STARTER — $750 setup + $40/month
-  • 5-page custom site (Home, About, Menu/Services, Contact, Gallery)
-  • Mobile-responsive and fast
-  • Custom domain setup
-  • Google Maps embed
-  • Up to 2 content updates/month
-  • Hosting, security patches & uptime monitoring
-  • Best for: Barbershops, small salons, single-location restaurants
+BE FOUND — $600 setup + $20/month
+  • 1-5 page fast, mobile-first site: hours, prices, address, map, booking link
+  • Structured data (JSON-LD) so AI assistants can read it
+  • Domain, hosting, security, 1 small edit/month
 
-PRO — $1,500 setup + $75/month
-  • Everything in Starter
-  • Booking integration (Calendly, Vagaro, Booksy, etc.)
-  • Custom domain email
-  • QR code menu — update without reprinting
-  • Social media feeds embedded
-  • Up to 4 content updates/month
-  • Best for: Established restaurants, cafes, bakeries
+KEEP FRESH (most popular, lead offer) — $1,200 setup + $65/month
+  • Everything in Be Found
+  • Google Business Profile, Apple and Bing listings completed
+  • Send a change request; it is updated after owner approval; up to 4 edits/month
 
-CUSTOM — "Let's talk" (no set price)
-  • E-commerce & online ordering
-  • Square POS integration
-  • Multi-location support
-  • Best for: Shops with specific or complex requirements
+BOOK THROUGH ASSISTANTS — $2,400 setup + $120/month
+  • Everything in Keep Fresh
+  • Online booking via Booksy, Fresha or Square (owner pays the platform), llms.txt, booking page an AI agent can complete
+  • Monthly assistant test report (dated results; no ranking promises)
 
 FOUNDING OFFER (limited — first 3 Shrewsbury shops only):
-  $300 one-time + $30/month for life on the Starter tier. Just mention this when you reach out.
+  Keep Fresh at the Be Found setup price: $600 one-time + $65/month, in exchange for a testimonial and permission to show before/after. Just mention this when you reach out.
 
 Process (how it works):
 1. Free 20-minute meeting — in person at your shop, or by phone

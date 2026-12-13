@@ -176,7 +176,7 @@ export function RouteStage() {
               <a href={`tel:${SITE.phone.replace(/\D/g, "")}`} className={ghost}>Call or text {SITE.phone}</a>
               <a href={`mailto:${SITE.email}`} className={ghost}>{SITE.email}</a>
             </div>
-            <p className="mt-10 text-sm text-white/60">&copy; {new Date().getFullYear()} {SITE.name} · {SITE.location} · <a className="underline" href="/llms.txt">llms.txt</a> · <a className="underline" href="/classic">classic site</a></p>
+            <p className="mt-10 text-sm text-white/60">&copy; {new Date().getFullYear()} {SITE.name} · {SITE.location} · <a className="inline-block min-h-11 py-3 underline" href="/llms.txt">llms.txt</a> · <a className="inline-block min-h-11 py-3 underline" href="/classic">classic site</a></p>
           </Panel>
         </main>
       </div>
