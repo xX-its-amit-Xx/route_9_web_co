@@ -5,7 +5,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { SmoothScrollProvider } from "@/components/SmoothScrollProvider";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { RevealObserver } from "@/components/RevealObserver";
-import { SITE } from "@/lib/content";
+import { jsonLd } from "@/lib/agent";
 import "./globals.css";
 
 const geist = Geist({
@@ -65,32 +65,8 @@ export const metadata: Metadata = {
     images: ["/opengraph-image"],
   },
   robots: { index: true, follow: true },
-};
-
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  name: "Route 9 Web",
-  description:
-    "Custom websites and ongoing maintenance for independent businesses along Route 9 in central Massachusetts.",
-  url: "https://route9web.com",
-  email: SITE.email,
-  telephone: `+1${SITE.phone.replace(/\D/g, "")}`,
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Shrewsbury",
-    addressRegion: "MA",
-    addressCountry: "US",
-  },
-  areaServed: [
-    "Shrewsbury, MA",
-    "Westborough, MA",
-    "Northborough, MA",
-    "Worcester, MA",
-    "Framingham, MA",
-  ],
-  serviceType: "Web Design and Development",
-  priceRange: "$$",
+  alternates: { canonical: "/" },
+  other: { "llms-txt": "/llms.txt" },
 };
 
 export default function RootLayout({
@@ -110,7 +86,7 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }}
         />
         <script
           dangerouslySetInnerHTML={{
